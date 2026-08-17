@@ -1,5 +1,10 @@
 # practical-windev
 
+
+> A hands-on learning repository containing exercises, experiments, and small projects.
+
+## Overview
+
 Exercises and projects in **WinDev** completed as part of my Software Engineering studies at **CFI-CIRAS** (Brazzaville, Congo).
 
 This repository covers desktop and business application development using the WinDev RAD environment and the WLangage programming language.
